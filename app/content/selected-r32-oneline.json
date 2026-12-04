@@ -1,0 +1,1611 @@
+{
+ "problems": [
+  {
+   "id": "R32N①-1",
+   "unitId": "r32.pyramid.third_of_cube",
+   "category": "geometry",
+   "domain": "立体図形",
+   "text": "下の（図1）のような1辺が3cmの立方体があります。この立方体を（図2）のように切り分けて、合同な四角すいを3つつくりました。(1)（図2）の四角すい1つの体積は何cm³ですか。(2) 四角すいの体積はもとの立方体の体積の何倍ですか。",
+   "sourceText": "下の（図1）のような1辺が3cmの立方体があります。この立方体を（図2）のように切り分けて、合同な四角すいを3つつくりました。(1)（図2）の四角すい1つの体積は何cm³ですか。(2) 四角すいの体積はもとの立方体の体積の何倍ですか。",
+   "source": {
+    "title": "R32N①-1",
+    "url": "https://app.notion.com/42c2b010743c81a7ba04eb781f7e1ce2",
+    "notionPageId": "42c2b010743c81a7ba04eb781f7e1ce2",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32N①-1（図は後期3 図版 p.755 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 9cm³ (2) 1/3倍",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "227b746b66624f90d8291a40329f1b848c744d31146d56dd715b773be2fd50a3"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "9",
+      "d": "1",
+      "unit": "cm³",
+      "dimension": "volume",
+      "acceptedUnits": {
+       "cm³": "1",
+       "cm3": "1",
+       "立方センチメートル": "1"
+      },
+      "label": "(1)"
+     },
+     {
+      "n": "1",
+      "d": "3",
+      "unit": "倍",
+      "dimension": "scalar",
+      "acceptedUnits": {
+       "倍": "1"
+      },
+      "label": "(2)"
+     }
+    ]
+   },
+   "difficulty": 4,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": false,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "立方体の体積",
+      "body": "1辺3cmの立方体の体積を出します。",
+      "equation": "3×3×3＝27（cm³）",
+      "id": "s1"
+     },
+     {
+      "title": "(1) 1つ分",
+      "body": "合同な四角すい3つに分けたので、1つ分は立方体の3分の1です。",
+      "equation": "27÷3＝9（cm³）",
+      "checkpoint": {
+       "prompt": "四角すい1つの体積は何cm³ですか。",
+       "answer": {
+        "n": "9",
+        "d": "1",
+        "unit": "cm³",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm³": "1"
+        }
+       }
+      },
+      "id": "s2"
+     },
+     {
+      "title": "(2) 何倍か",
+      "body": "四角すい1つの体積を、立方体の体積でわります。",
+      "equation": "9÷27＝1/3（倍）",
+      "id": "s3"
+     },
+     {
+      "title": "公式にする",
+      "body": "四角すいの底面は1辺3cmの正方形、高さは3cmで、立方体と底面積・高さが同じです。だから、すい体の体積＝底面積×高さ×1/3 になります。",
+      "equation": "3×3×3×1/3＝9（cm³）",
+      "id": "s4"
+     }
+    ]
+   },
+   "figure": "figs/r32/N①-1.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32H①-3",
+   "unitId": "r32.pyramid.square_surface",
+   "category": "geometry",
+   "domain": "立体図形",
+   "text": "右の図のような、底面が1辺16cmの正方形で、高さが15cmの正四角すいがあります。(1) この立体の体積を求めなさい。(2) この立体の表面積を求めなさい。（図：側面の二等辺三角形の高さは17cm）",
+   "sourceText": "右の図のような、底面が1辺16cmの正方形で、高さが15cmの正四角すいがあります。(1) この立体の体積を求めなさい。(2) この立体の表面積を求めなさい。（図：側面の二等辺三角形の高さは17cm）",
+   "source": {
+    "title": "R32H①-3",
+    "url": "https://app.notion.com/42c2b010743c8185b232d876ae11abf6",
+    "notionPageId": "42c2b010743c8185b232d876ae11abf6",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32H①-3（図は後期3 図版 p.782 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 1280cm³ (2) 800cm²",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "f350baa52343031e8e0fef8e96aab0b72239082da460da547b2efc0145597e90"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "1280",
+      "d": "1",
+      "unit": "cm³",
+      "dimension": "volume",
+      "acceptedUnits": {
+       "cm³": "1",
+       "cm3": "1",
+       "立方センチメートル": "1"
+      },
+      "label": "(1)"
+     },
+     {
+      "n": "800",
+      "d": "1",
+      "unit": "cm²",
+      "dimension": "area",
+      "acceptedUnits": {
+       "cm²": "1",
+       "cm2": "1",
+       "平方センチメートル": "1"
+      },
+      "label": "(2)"
+     }
+    ]
+   },
+   "difficulty": 5,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": true,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "(1) 体積",
+      "body": "底面は1辺16cmの正方形、高さは15cmです。",
+      "equation": "16×16×15×1/3＝1280（cm³）",
+      "checkpoint": {
+       "prompt": "(1)の答えは何cm³ですか。",
+       "answer": {
+        "n": "1280",
+        "d": "1",
+        "unit": "cm³",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm³": "1"
+        }
+       }
+      },
+      "id": "s1"
+     },
+     {
+      "title": "底面",
+      "body": "底面の正方形の面積です。",
+      "equation": "16×16＝256（cm²）",
+      "id": "s2"
+     },
+     {
+      "title": "側面1枚",
+      "body": "側面は底辺16cm・高さ17cmの二等辺三角形です（高さは立体の高さ15cmではなく、側面の三角形の高さ17cmを使います）。",
+      "equation": "16×17÷2＝136（cm²）",
+      "id": "s3"
+     },
+     {
+      "title": "側面4枚",
+      "body": "合同な二等辺三角形が4枚あります。",
+      "equation": "136×4＝544（cm²）",
+      "id": "s4"
+     },
+     {
+      "title": "(2) 表面積",
+      "body": "底面と側面を合わせます。",
+      "equation": "256＋544＝800（cm²）",
+      "id": "s5"
+     }
+    ]
+   },
+   "figure": "figs/r32/H①-3.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32H③-1",
+   "unitId": "r32.cone.volume_surface",
+   "category": "geometry",
+   "domain": "立体図形",
+   "text": "※円周率は3.14とします。図のような円すいがあります。(1) 円すいの体積を求めなさい。(2) 円すいの表面積を求めなさい。（図：高さ8cm、母線10cm、底面の半径6cm）",
+   "sourceText": "※円周率は3.14とします。図のような円すいがあります。(1) 円すいの体積を求めなさい。(2) 円すいの表面積を求めなさい。（図：高さ8cm、母線10cm、底面の半径6cm）",
+   "source": {
+    "title": "R32H③-1",
+    "url": "https://app.notion.com/42c2b010743c81cd9a16f582facac85c",
+    "notionPageId": "42c2b010743c81cd9a16f582facac85c",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32H③-1（図は後期3 図版 p.788 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 301.44cm³ (2) 301.44cm²",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "4920cac19d305fe9dfd802add3056c0ecf8887d0ea8f89ff233fa4d55f4651e0"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "7536",
+      "d": "25",
+      "unit": "cm³",
+      "dimension": "volume",
+      "acceptedUnits": {
+       "cm³": "1",
+       "cm3": "1",
+       "立方センチメートル": "1"
+      },
+      "label": "(1)"
+     },
+     {
+      "n": "7536",
+      "d": "25",
+      "unit": "cm²",
+      "dimension": "area",
+      "acceptedUnits": {
+       "cm²": "1",
+       "cm2": "1",
+       "平方センチメートル": "1"
+      },
+      "label": "(2)"
+     }
+    ]
+   },
+   "difficulty": 4,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": true,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "(1) 体積",
+      "body": "底面の半径6cm、高さ8cmの円すいです。3.14はまとめて最後にかけます。",
+      "equation": "6×6×3.14×8×1/3＝96×3.14＝301.44（cm³）",
+      "checkpoint": {
+       "prompt": "(1)の答えは何cm³ですか。",
+       "answer": {
+        "n": "7536",
+        "d": "25",
+        "unit": "cm³",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm³": "1"
+        }
+       }
+      },
+      "id": "s1"
+     },
+     {
+      "title": "側面積",
+      "body": "円すいの側面積は「母線×底面の半径×3.14」で出せます。母線は10cmです（高さ8cmではありません）。",
+      "equation": "10×6×3.14＝60×3.14",
+      "id": "s2"
+     },
+     {
+      "title": "底面積",
+      "body": "底面は半径6cmの円です。",
+      "equation": "6×6×3.14＝36×3.14",
+      "id": "s3"
+     },
+     {
+      "title": "(2) 表面積",
+      "body": "側面と底面を合わせます。",
+      "equation": "(60＋36)×3.14＝96×3.14＝301.44（cm²）",
+      "id": "s4"
+     }
+    ]
+   },
+   "figure": "figs/r32/H③-1.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32H④-1",
+   "unitId": "r32.cone.on_cylinder",
+   "category": "geometry",
+   "domain": "立体図形",
+   "text": "※円周率は3.14とします。円柱と円すいを重ねた立体です。(1) この立体の体積を求めなさい。(2) この立体の表面積を求めなさい。（図：円柱は底面の半径15cm・高さ24cm。上の円すいは高さ8cm・母線17cm）",
+   "sourceText": "※円周率は3.14とします。円柱と円すいを重ねた立体です。(1) この立体の体積を求めなさい。(2) この立体の表面積を求めなさい。（図：円柱は底面の半径15cm・高さ24cm。上の円すいは高さ8cm・母線17cm）",
+   "source": {
+    "title": "R32H④-1",
+    "url": "https://app.notion.com/42c2b010743c8115b105c42b2c1a2888",
+    "notionPageId": "42c2b010743c8115b105c42b2c1a2888",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32H④-1（図は後期3 図版 p.792 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 18840cm³ (2) 3768cm²",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "28768d217a9d7d43ebd5c3af285b198cd329dbbd6bb4e0704f45deffb4451a2d"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "18840",
+      "d": "1",
+      "unit": "cm³",
+      "dimension": "volume",
+      "acceptedUnits": {
+       "cm³": "1",
+       "cm3": "1",
+       "立方センチメートル": "1"
+      },
+      "label": "(1)"
+     },
+     {
+      "n": "3768",
+      "d": "1",
+      "unit": "cm²",
+      "dimension": "area",
+      "acceptedUnits": {
+       "cm²": "1",
+       "cm2": "1",
+       "平方センチメートル": "1"
+      },
+      "label": "(2)"
+     }
+    ]
+   },
+   "difficulty": 5,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": true,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "円柱の体積",
+      "body": "底面の半径15cm、高さ24cmです。",
+      "equation": "15×15×3.14×24＝5400×3.14",
+      "id": "s1"
+     },
+     {
+      "title": "円すいの体積",
+      "body": "同じ底面で、高さ8cmの円すいです。",
+      "equation": "15×15×3.14×8×1/3＝600×3.14",
+      "id": "s2"
+     },
+     {
+      "title": "(1) 体積",
+      "body": "2つを合わせます。",
+      "equation": "(5400＋600)×3.14＝18840（cm³）",
+      "checkpoint": {
+       "prompt": "(1)の答えは何cm³ですか。",
+       "answer": {
+        "n": "18840",
+        "d": "1",
+        "unit": "cm³",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm³": "1"
+        }
+       }
+      },
+      "id": "s3"
+     },
+     {
+      "title": "表面の分け方",
+      "body": "円柱の上の円は円すいの底面とくっついて見えなくなります。表面は「円すいの側面」「円柱の側面」「下の底面」の3つです。",
+      "equation": "円すいの側面＋円柱の側面＋下の底面",
+      "id": "s4"
+     },
+     {
+      "title": "(2) 表面積",
+      "body": "円すいの側面は母線17cm×半径15cm×3.14、円柱の側面は直径30cm×3.14×高さ24cm です。",
+      "equation": "(17×15＋30×24＋15×15)×3.14＝1200×3.14＝3768（cm²）",
+      "id": "s5"
+     }
+    ]
+   },
+   "figure": "figs/r32/H④-1.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32H④-2",
+   "unitId": "r32.cone.half_cut",
+   "category": "geometry",
+   "domain": "立体図形",
+   "text": "※円周率は3.14とします。図のような円すいを半分に切った立体があります。(1) この立体の体積を求めなさい。(2) この立体の表面積を求めなさい。（図：もとの円すいは母線17cm・高さ15cm・底面の半径8cm）",
+   "sourceText": "※円周率は3.14とします。図のような円すいを半分に切った立体があります。(1) この立体の体積を求めなさい。(2) この立体の表面積を求めなさい。（図：もとの円すいは母線17cm・高さ15cm・底面の半径8cm）",
+   "source": {
+    "title": "R32H④-2",
+    "url": "https://app.notion.com/42c2b010743c8185bd55e15bb94348b0",
+    "notionPageId": "42c2b010743c8185bd55e15bb94348b0",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32H④-2（図は後期3 図版 p.793 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 502.4cm³ (2) 434cm²",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "b544c630486bdf97fe18762c973f4cb9eddb54332627aedb7c0ba5687074639d"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "2512",
+      "d": "5",
+      "unit": "cm³",
+      "dimension": "volume",
+      "acceptedUnits": {
+       "cm³": "1",
+       "cm3": "1",
+       "立方センチメートル": "1"
+      },
+      "label": "(1)"
+     },
+     {
+      "n": "434",
+      "d": "1",
+      "unit": "cm²",
+      "dimension": "area",
+      "acceptedUnits": {
+       "cm²": "1",
+       "cm2": "1",
+       "平方センチメートル": "1"
+      },
+      "label": "(2)"
+     }
+    ]
+   },
+   "difficulty": 5,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": true,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "もとの円すい",
+      "body": "底面の半径8cm、高さ15cmの円すいの体積です。",
+      "equation": "8×8×3.14×15×1/3＝320×3.14",
+      "id": "s1"
+     },
+     {
+      "title": "(1) 体積",
+      "body": "半分に切ったので半分です。",
+      "equation": "320×3.14÷2＝160×3.14＝502.4（cm³）",
+      "checkpoint": {
+       "prompt": "(1)の答えは何cm³ですか。",
+       "answer": {
+        "n": "2512",
+        "d": "5",
+        "unit": "cm³",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm³": "1"
+        }
+       }
+      },
+      "id": "s2"
+     },
+     {
+      "title": "曲面と底面",
+      "body": "もとの円すいの側面（母線17cm）と底面を合わせて、半分にします。",
+      "equation": "(17×8＋8×8)×3.14÷2＝100×3.14＝314（cm²）",
+      "id": "s3"
+     },
+     {
+      "title": "切り口",
+      "body": "切り口は、底辺が直径16cm、高さが15cmの三角形です。",
+      "equation": "16×15÷2＝120（cm²）",
+      "id": "s4"
+     },
+     {
+      "title": "(2) 表面積",
+      "body": "曲面と底面の半分に、切り口を足します。",
+      "equation": "314＋120＝434（cm²）",
+      "id": "s5"
+     }
+    ]
+   },
+   "figure": "figs/r32/H④-2.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32H④-4",
+   "unitId": "r32.frustum.square_surface",
+   "category": "geometry",
+   "domain": "立体図形",
+   "text": "右の図のように、底面が正方形で、側面が合同な二等辺三角形である四角すいを、底面と平行な面で切った立体（四角すい台）があります。(1) はじめの四角すいの表面積を求めなさい。(2) 四角すい台の表面積を求めなさい。（図：底面の正方形の1辺12cm。側面の二等辺三角形の高さは、切り取った部分5cm＋四角すい台の部分10cm）",
+   "sourceText": "右の図のように、底面が正方形で、側面が合同な二等辺三角形である四角すいを、底面と平行な面で切った立体（四角すい台）があります。(1) はじめの四角すいの表面積を求めなさい。(2) 四角すい台の表面積を求めなさい。（図：底面の正方形の1辺12cm。側面の二等辺三角形の高さは、切り取った部分5cm＋四角すい台の部分10cm）",
+   "source": {
+    "title": "R32H④-4",
+    "url": "https://app.notion.com/42c2b010743c8126b8bfc596eb75c7f7",
+    "notionPageId": "42c2b010743c8126b8bfc596eb75c7f7",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32H④-4（図は後期3 図版 p.795 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 504cm² (2) 480cm²",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "6a87fc9de0482c637022c912a982dda83522cf1922fbc76b84de5d2a5fb382de"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "504",
+      "d": "1",
+      "unit": "cm²",
+      "dimension": "area",
+      "acceptedUnits": {
+       "cm²": "1",
+       "cm2": "1",
+       "平方センチメートル": "1"
+      },
+      "label": "(1)"
+     },
+     {
+      "n": "480",
+      "d": "1",
+      "unit": "cm²",
+      "dimension": "area",
+      "acceptedUnits": {
+       "cm²": "1",
+       "cm2": "1",
+       "平方センチメートル": "1"
+      },
+      "label": "(2)"
+     }
+    ]
+   },
+   "difficulty": 5,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": true,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "(1) はじめの四角すい",
+      "body": "底面は1辺12cmの正方形、側面は底辺12cm・高さ5＋10＝15cmの二等辺三角形4つです。",
+      "equation": "12×12＋12×15÷2×4＝144＋360＝504（cm²）",
+      "checkpoint": {
+       "prompt": "(1)の答えは何cm²ですか。",
+       "answer": {
+        "n": "504",
+        "d": "1",
+        "unit": "cm²",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm²": "1"
+        }
+       }
+      },
+      "id": "s1"
+     },
+     {
+      "title": "相似比",
+      "body": "切り取った小さい四角すいと、はじめの四角すいは相似です。側面の高さの比が相似比です。",
+      "equation": "5：(5＋10)＝1：3",
+      "id": "s2"
+     },
+     {
+      "title": "切り口の正方形",
+      "body": "切り口の1辺は、底面の1辺の1/3です。",
+      "equation": "12×1/3＝4（cm）",
+      "id": "s3"
+     },
+     {
+      "title": "側面の台形",
+      "body": "側面は上底4cm・下底12cm・高さ10cmの台形が4つです。",
+      "equation": "(4＋12)×10÷2＝80（cm²）",
+      "id": "s4"
+     },
+     {
+      "title": "(2) 表面積",
+      "body": "上の面・下の面・側面4つを合わせます。",
+      "equation": "4×4＋12×12＋80×4＝16＋144＋320＝480（cm²）",
+      "id": "s5"
+     }
+    ]
+   },
+   "figure": "figs/r32/H④-4.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32H⑤-3",
+   "unitId": "r32.frustum.cone_stack",
+   "category": "geometry",
+   "domain": "立体図形",
+   "text": "※円周率は3.14とします。（図1）のような展開図で表される円すいを、（図2）のような円すい台の上にのせると、1つの大きな円すいができます。(1) 円すい台の上の面の円の半径を求めなさい。(2) 円すい台の下の面の円の半径を求めなさい。(3) 2つを組み合わせてできる大きい円すいの高さを求めなさい。(4) 円すい台の表面積を求めなさい。(5) 円すい台の体積を求めなさい。（図1：側面のおうぎ形は半径10cm・中心角216°。図2：円すい台の高さ12cm、母線15cm）",
+   "sourceText": "※円周率は3.14とします。（図1）のような展開図で表される円すいを、（図2）のような円すい台の上にのせると、1つの大きな円すいができます。(1) 円すい台の上の面の円の半径を求めなさい。(2) 円すい台の下の面の円の半径を求めなさい。(3) 2つを組み合わせてできる大きい円すいの高さを求めなさい。(4) 円すい台の表面積を求めなさい。(5) 円すい台の体積を求めなさい。（図1：側面のおうぎ形は半径10cm・中心角216°。図2：円すい台の高さ12cm、母線15cm）",
+   "source": {
+    "title": "R32H⑤-3",
+    "url": "https://app.notion.com/42c2b010743c8115be66fc0c1e019bb9",
+    "notionPageId": "42c2b010743c8115be66fc0c1e019bb9",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32H⑤-3（図は後期3 図版 p.798 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 6cm (2) 15cm (3) 20cm (4) 1808.64cm² (5) 4408.56cm³",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "fb6d2bf537a37df4ec9c65c75cc9cddbbf2228c8d8d3b65518144b010d0cd087"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "6",
+      "d": "1",
+      "unit": "cm",
+      "dimension": "length",
+      "acceptedUnits": {
+       "cm": "1",
+       "センチメートル": "1",
+       "mm": "1/10",
+       "m": "100"
+      },
+      "label": "(1)"
+     },
+     {
+      "n": "15",
+      "d": "1",
+      "unit": "cm",
+      "dimension": "length",
+      "acceptedUnits": {
+       "cm": "1",
+       "センチメートル": "1",
+       "mm": "1/10",
+       "m": "100"
+      },
+      "label": "(2)"
+     },
+     {
+      "n": "20",
+      "d": "1",
+      "unit": "cm",
+      "dimension": "length",
+      "acceptedUnits": {
+       "cm": "1",
+       "センチメートル": "1",
+       "mm": "1/10",
+       "m": "100"
+      },
+      "label": "(3)"
+     },
+     {
+      "n": "45216",
+      "d": "25",
+      "unit": "cm²",
+      "dimension": "area",
+      "acceptedUnits": {
+       "cm²": "1",
+       "cm2": "1",
+       "平方センチメートル": "1"
+      },
+      "label": "(4)"
+     },
+     {
+      "n": "110214",
+      "d": "25",
+      "unit": "cm³",
+      "dimension": "volume",
+      "acceptedUnits": {
+       "cm³": "1",
+       "cm3": "1",
+       "立方センチメートル": "1"
+      },
+      "label": "(5)"
+     }
+    ]
+   },
+   "difficulty": 5,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": true,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "(1) 上の面の半径",
+      "body": "展開図の円すいは母線10cm・中心角216°。中心角/360＝底面の半径/母線 です。",
+      "equation": "10×216/360＝6（cm）",
+      "checkpoint": {
+       "prompt": "(1)の答えは何cmですか。",
+       "answer": {
+        "n": "6",
+        "d": "1",
+        "unit": "cm",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm": "1"
+        }
+       }
+      },
+      "id": "s1"
+     },
+     {
+      "title": "(2) 下の面の半径",
+      "body": "大きい円すいの母線は10＋15＝25cm。中心角は同じ216°です。",
+      "equation": "25×216/360＝15（cm）",
+      "id": "s2"
+     },
+     {
+      "title": "(3) 高さ",
+      "body": "小さい円すいと大きい円すいの相似比は10：25＝2：5。円すい台の高さ12cmが 5−2＝3 にあたります。",
+      "equation": "12÷3＝4、4×5＝20（cm）",
+      "checkpoint": {
+       "prompt": "(3)の答えは何cmですか。",
+       "answer": {
+        "n": "20",
+        "d": "1",
+        "unit": "cm",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm": "1"
+        }
+       }
+      },
+      "id": "s3"
+     },
+     {
+      "title": "(4) 表面積",
+      "body": "上下の円と、側面（大きい円すいの側面−小さい円すいの側面）を合わせます。",
+      "equation": "(6×6＋15×15＋25×15−10×6)×3.14＝576×3.14＝1808.64（cm²）",
+      "id": "s4"
+     },
+     {
+      "title": "(5) 体積",
+      "body": "大きい円すい（高さ20cm）から、小さい円すい（高さ20−12＝8cm）を引きます。",
+      "equation": "15×15×3.14×20×1/3−6×6×3.14×8×1/3＝(1500−96)×3.14＝4408.56（cm³）",
+      "id": "s5"
+     }
+    ]
+   },
+   "figure": "figs/r32/H⑤-3.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32H⑥-3",
+   "unitId": "r32.cone.rolling_mixed",
+   "category": "geometry",
+   "domain": "立体図形",
+   "text": "※円周率は3.14とします。円すいを図のように横にして、すべらないように転がしたところ、半径41cmの点線の円上を1周するのに、円すいは4と5/9回転しました。(1) 底面の円の半径を求めなさい。(2) 円すいの体積は3391.2cm³です。円すいの高さを求めなさい。",
+   "sourceText": "※円周率は3.14とします。円すいを図のように横にして、すべらないように転がしたところ、半径41cmの点線の円上を1周するのに、円すいは4と5/9回転しました。(1) 底面の円の半径を求めなさい。(2) 円すいの体積は3391.2cm³です。円すいの高さを求めなさい。",
+   "source": {
+    "title": "R32H⑥-3",
+    "url": "https://app.notion.com/42c2b010743c819495d5f7c5df46bd64",
+    "notionPageId": "42c2b010743c819495d5f7c5df46bd64",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32H⑥-3（図は後期3 図版 p.801 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 9cm (2) 40cm",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "ea80c3289ede1baaf1b096245fbcc9a15a9759d925e4cc67d5674fe3acbbf25d"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "9",
+      "d": "1",
+      "unit": "cm",
+      "dimension": "length",
+      "acceptedUnits": {
+       "cm": "1",
+       "センチメートル": "1",
+       "mm": "1/10",
+       "m": "100"
+      },
+      "label": "(1)"
+     },
+     {
+      "n": "40",
+      "d": "1",
+      "unit": "cm",
+      "dimension": "length",
+      "acceptedUnits": {
+       "cm": "1",
+       "センチメートル": "1",
+       "mm": "1/10",
+       "m": "100"
+      },
+      "label": "(2)"
+     }
+    ]
+   },
+   "difficulty": 5,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": true,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "母線",
+      "body": "円すいは頂点を中心に転がるので、点線の円の半径41cmが母線です。",
+      "equation": "母線＝41cm",
+      "id": "s1"
+     },
+     {
+      "title": "回転数の式",
+      "body": "1周する間に、底面の円周が点線の円周の上を回転数の分だけ転がります。円周は半径に比例するので、底面の半径×回転数＝母線 です。",
+      "equation": "底面の半径×4と5/9＝41",
+      "id": "s2"
+     },
+     {
+      "title": "(1) 底面の半径",
+      "body": "41を4と5/9（＝41/9）でわります。",
+      "equation": "41÷41/9＝9（cm）",
+      "checkpoint": {
+       "prompt": "(1)の答えは何cmですか。",
+       "answer": {
+        "n": "9",
+        "d": "1",
+        "unit": "cm",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm": "1"
+        }
+       }
+      },
+      "id": "s3"
+     },
+     {
+      "title": "体積を3.14でわる",
+      "body": "体積3391.2cm³を3.14でわっておくと、計算が楽になります。",
+      "equation": "3391.2÷3.14＝1080",
+      "id": "s4"
+     },
+     {
+      "title": "(2) 高さ",
+      "body": "9×9×高さ×1/3＝1080 です。",
+      "equation": "27×高さ＝1080 → 高さ＝40（cm）",
+      "id": "s5"
+     }
+    ]
+   },
+   "figure": "figs/r32/H⑥-3.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32T⑤-2",
+   "unitId": "r32.roll.circle_around_two_circles",
+   "category": "geometry",
+   "domain": "図形の移動（転がり）",
+   "text": "※円周率は3.14とします。右の図のように、固定した2つの円のまわりを、斜線をつけた円が転がりながら1周します。3つの円の半径はすべて3cmです。このとき、斜線をつけた円の中心が動く線の長さを求めなさい。",
+   "sourceText": "※円周率は3.14とします。右の図のように、固定した2つの円のまわりを、斜線をつけた円が転がりながら1周します。3つの円の半径はすべて3cmです。このとき、斜線をつけた円の中心が動く線の長さを求めなさい。",
+   "source": {
+    "title": "R32T⑤-2",
+    "url": "https://app.notion.com/42c2b010743c81a0b203d18a5436e088",
+    "notionPageId": "42c2b010743c81a0b203d18a5436e088",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32T⑤-2（図は後期3 図版 p.820 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "50.24cm",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "5ddf9e8982e28421a51860255d1c96263f8a0ebad04d4f4e93418e21c1479c93"
+   },
+   "answer": {
+    "n": "1256",
+    "d": "25",
+    "unit": "cm",
+    "dimension": "length",
+    "acceptedUnits": {
+     "cm": "1",
+     "センチメートル": "1",
+     "mm": "1/10",
+     "m": "100"
+    }
+   },
+   "difficulty": 5,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": false,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "中心の通り道",
+      "body": "斜線の円の中心は、固定した円の中心から3＋3＝6cmはなれたところを動きます。",
+      "equation": "半径6cmの弧",
+      "id": "s1"
+     },
+     {
+      "title": "正三角形",
+      "body": "固定した2つの円の中心B・Cと、斜線の円がちょうど両方にふれたときの中心A・Dを結ぶと、1辺6cmの正三角形が2つできます。",
+      "equation": "三角形ABC・BCD は正三角形",
+      "id": "s2"
+     },
+     {
+      "title": "弧の中心角",
+      "body": "BやCのまわりで、正三角形2つ分の角をのぞいた部分が弧になります。",
+      "equation": "360−60×2＝240（度）",
+      "checkpoint": {
+       "prompt": "弧1つの中心角は何度ですか。",
+       "answer": {
+        "n": "240",
+        "d": "1",
+        "unit": "度",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "度": "1"
+        }
+       }
+      },
+      "id": "s3"
+     },
+     {
+      "title": "長さ",
+      "body": "半径6cm・中心角240°の弧が2つです。",
+      "equation": "6×2×3.14×240/360×2＝50.24（cm）",
+      "id": "s4"
+     }
+    ]
+   },
+   "figure": "figs/r32/T⑤-2.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32T⑤-3",
+   "unitId": "r32.roll.semicircle",
+   "category": "geometry",
+   "domain": "図形の移動（転がり）",
+   "text": "※円周率は3.14とします。半径4cmの半円が、直線ℓの上を㋐の位置から㋒の位置まですべらずに転がり1回転します。(1) 半円が㋑の位置から㋒の位置まで転がる間に、半円の曲線部分が通ってできる図形の周りの長さと面積を求めなさい。(2) 半円が㋐の位置から㋒の位置まで転がるとき、半円の中心が通ってできる線の長さを求めなさい。（図：㋐は直径が直線上で弧が上、㋑は直径が直線に垂直に立った位置、㋒は再び直径が直線上）",
+   "sourceText": "※円周率は3.14とします。半径4cmの半円が、直線ℓの上を㋐の位置から㋒の位置まですべらずに転がり1回転します。(1) 半円が㋑の位置から㋒の位置まで転がる間に、半円の曲線部分が通ってできる図形の周りの長さと面積を求めなさい。(2) 半円が㋐の位置から㋒の位置まで転がるとき、半円の中心が通ってできる線の長さを求めなさい。（図：㋐は直径が直線上で弧が上、㋑は直径が直線に垂直に立った位置、㋒は再び直径が直線上）",
+   "source": {
+    "title": "R32T⑤-3",
+    "url": "https://app.notion.com/42c2b010743c81c5845fc08301a77433",
+    "notionPageId": "42c2b010743c81c5845fc08301a77433",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32T⑤-3（図は後期3 図版 p.821 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 周りの長さ37.68cm、面積50.24cm² (2) 25.12cm",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "e545ee3246832dcea6cd086d607f80bf7efd225d1f30e3743bd0601671fdc250"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "942",
+      "d": "25",
+      "unit": "cm",
+      "dimension": "length",
+      "acceptedUnits": {
+       "cm": "1",
+       "センチメートル": "1",
+       "mm": "1/10",
+       "m": "100"
+      },
+      "label": "(1)周り"
+     },
+     {
+      "n": "1256",
+      "d": "25",
+      "unit": "cm²",
+      "dimension": "area",
+      "acceptedUnits": {
+       "cm²": "1",
+       "cm2": "1",
+       "平方センチメートル": "1"
+      },
+      "label": "(1)面積"
+     },
+     {
+      "n": "628",
+      "d": "25",
+      "unit": "cm",
+      "dimension": "length",
+      "acceptedUnits": {
+       "cm": "1",
+       "センチメートル": "1",
+       "mm": "1/10",
+       "m": "100"
+      },
+      "label": "(2)"
+     }
+    ]
+   },
+   "difficulty": 6,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": false,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "(1) ㋑→㋒の動き",
+      "body": "㋑では直径が直線に垂直に立っています。㋒まで、半円は直径の下のはし（直線との接点）を中心に90°回ります。",
+      "equation": "下のはしを中心に90°回る",
+      "id": "s1"
+     },
+     {
+      "title": "(1) 周りの長さ",
+      "body": "曲線部分が通ってできる図形の周りは、㋑と㋒の半円の弧2つと、半径8cm（直径）・中心角90°の弧です。",
+      "equation": "8×3.14×180/360×2＋16×3.14×90/360＝37.68（cm）",
+      "checkpoint": {
+       "prompt": "(1)の周りの長さは何cmですか。",
+       "answer": {
+        "n": "942",
+        "d": "25",
+        "unit": "cm",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm": "1"
+        }
+       }
+      },
+      "id": "s2"
+     },
+     {
+      "title": "(1) 面積",
+      "body": "㋑の位置の半円を等積移動すると、半径8cm・中心角90°のおうぎ形になります。",
+      "equation": "8×8×3.14×90/360＝50.24（cm²）",
+      "id": "s3"
+     },
+     {
+      "title": "(2) 中心の動き",
+      "body": "㋐→㋒で、中心は ① はしを中心に90°（半径4cmの弧）② 弧が転がる間はまっすぐ ③ はしを中心に90°（半径4cmの弧）と動きます。まっすぐな部分の長さは、半円の弧の長さと同じです。",
+      "equation": "弧2つ＋直線1本",
+      "id": "s4"
+     },
+     {
+      "title": "(2) 長さ",
+      "body": "半径4cm・中心角90°の弧2つと、半円の弧の長さです。",
+      "equation": "8×3.14×90/360×2＋8×3.14×180/360＝25.12（cm）",
+      "id": "s5"
+     }
+    ]
+   },
+   "figure": "figs/r32/T⑤-3.png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32T⑥-1(3)",
+   "unitId": "r32.train.tunnel_inside",
+   "category": "oneline",
+   "domain": "通過算",
+   "text": "長さ200mの列車が長さ2000mのトンネルを通るのに、最後尾がトンネルに入ってから先頭がトンネルを出るまでちょうど117秒かかりました。この列車が、長さ4000mのトンネルを通るのに、最後尾がトンネルに入ってから先頭がトンネルを出るまで□秒かかります。",
+   "sourceText": "長さ200mの列車が長さ2000mのトンネルを通るのに、最後尾がトンネルに入ってから先頭がトンネルを出るまでちょうど117秒かかりました。この列車が、長さ4000mのトンネルを通るのに、最後尾がトンネルに入ってから先頭がトンネルを出るまで□秒かかります。",
+   "source": {
+    "title": "R32T⑥-1(3)",
+    "url": "https://app.notion.com/42c2b010743c81cebc4fca3172d9276b",
+    "notionPageId": "42c2b010743c81cebc4fca3172d9276b",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32T⑥-1(3)",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "247",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。"
+   },
+   "answer": {
+    "n": "247",
+    "d": "1",
+    "unit": "秒",
+    "dimension": "scalar",
+    "acceptedUnits": {
+     "秒": "1"
+    }
+   },
+   "difficulty": 4,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": false,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "進む道のり（2000m）",
+      "body": "最後尾がトンネルに入ってから先頭が出るまでに、列車はトンネルの長さから列車の長さを引いた分だけ進みます。",
+      "equation": "2000−200＝1800（m）",
+      "id": "s1"
+     },
+     {
+      "title": "進む道のり（4000m）",
+      "body": "長いトンネルでも同じように考えます。",
+      "equation": "4000−200＝3800（m）",
+      "checkpoint": {
+       "prompt": "長いトンネルで進む道のりは何mですか。",
+       "answer": {
+        "n": "3800",
+        "d": "1",
+        "unit": "m",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "m": "1"
+        }
+       }
+      },
+      "id": "s2"
+     },
+     {
+      "title": "道のりの比",
+      "body": "速さは同じなので、時間は道のりに比例します。",
+      "equation": "1800：3800＝9：19",
+      "id": "s3"
+     },
+     {
+      "title": "時間",
+      "body": "117秒を19/9倍します。",
+      "equation": "117×19/9＝247（秒）",
+      "id": "s4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R32T⑥-1(4)",
+   "unitId": "r32.profit.discount_loss",
+   "category": "oneline",
+   "domain": "割合と比",
+   "text": "原価□円の商品に300円の利益を見込んで定価をつけ、定価の1割2分値引きで売ると60円の赤字になります。",
+   "sourceText": "原価□円の商品に300円の利益を見込んで定価をつけ、定価の1割2分値引きで売ると60円の赤字になります。",
+   "source": {
+    "title": "R32T⑥-1(4)",
+    "url": "https://app.notion.com/42c2b010743c8148843ccdd92a54e4fd",
+    "notionPageId": "42c2b010743c8148843ccdd92a54e4fd",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32T⑥-1(4)",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "2700",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。"
+   },
+   "answer": {
+    "n": "2700",
+    "d": "1",
+    "unit": "円",
+    "dimension": "scalar",
+    "acceptedUnits": {
+     "円": "1"
+    }
+   },
+   "difficulty": 4,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": false,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "値引き額",
+      "body": "300円もうかるはずが60円の赤字になったので、値引きした額は300円と60円の合計です。",
+      "equation": "300＋60＝360（円）",
+      "checkpoint": {
+       "prompt": "値引き額は何円ですか。",
+       "answer": {
+        "n": "360",
+        "d": "1",
+        "unit": "円",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "円": "1"
+        }
+       }
+      },
+      "id": "s1"
+     },
+     {
+      "title": "値引きの割合",
+      "body": "値引き額は定価の1割2分（0.12）です。",
+      "equation": "定価×0.12＝360",
+      "id": "s2"
+     },
+     {
+      "title": "定価",
+      "body": "360を0.12でわります。",
+      "equation": "360÷0.12＝3000（円）",
+      "id": "s3"
+     },
+     {
+      "title": "原価",
+      "body": "定価は原価に300円の利益を見込んだ値段です。",
+      "equation": "3000−300＝2700（円）",
+      "id": "s4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R32T⑥-1(5)",
+   "unitId": "r32.similar.pyramid_sliver",
+   "category": "geometry",
+   "domain": "相似・辺の比・面積比",
+   "text": "斜線部分の面積は□cm²です。（図：たて2cm＋4cm、横3cm＋5cmの長方形を4つの長方形に分けた図で、左下の頂点・2本の線の交点・右上の頂点を結んだ細長い四角形が斜線部分）",
+   "sourceText": "斜線部分の面積は□cm²です。（図：たて2cm＋4cm、横3cm＋5cmの長方形を4つの長方形に分けた図で、左下の頂点・2本の線の交点・右上の頂点を結んだ細長い四角形が斜線部分）",
+   "source": {
+    "title": "R32T⑥-1(5)",
+    "url": "https://app.notion.com/42c2b010743c819bab7ee398a5140d1c",
+    "notionPageId": "42c2b010743c819bab7ee398a5140d1c",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32T⑥-1(5)（図は後期3 図版 p.822 と同じ切り抜き）",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "7",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+    "figureSha256": "c98d643459df0591fdf464a9d33b088d8e13edce53494cd6ee61e91e5aab3cea"
+   },
+   "answer": {
+    "n": "7",
+    "d": "1",
+    "unit": "cm²",
+    "dimension": "area",
+    "acceptedUnits": {
+     "cm²": "1",
+     "cm2": "1",
+     "平方センチメートル": "1"
+    }
+   },
+   "difficulty": 5,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": false,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "相似を見つける",
+      "body": "三角形ABCと三角形AEFは、たての長さの比が(2＋4)：2＝3：1 の相似です。",
+      "equation": "相似比 3：1",
+      "id": "s1"
+     },
+     {
+      "title": "EFの長さ",
+      "body": "横の長さ(3＋5)cmの1/3です。",
+      "equation": "(3＋5)×1/3＝8/3（cm）",
+      "checkpoint": {
+       "prompt": "EFは何cmですか。",
+       "answer": {
+        "n": "8",
+        "d": "3",
+        "unit": "cm",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "cm": "1"
+        }
+       }
+      },
+      "id": "s2"
+     },
+     {
+      "title": "DEの長さ",
+      "body": "DEは5cmからEFを引いた長さです。",
+      "equation": "5−8/3＝7/3（cm）",
+      "id": "s3"
+     },
+     {
+      "title": "面積",
+      "body": "斜線部分は、DEを共通の底辺とする2つの三角形に分けられます。高さの和はたての長さ2＋4＝6cmです。",
+      "equation": "7/3×6÷2＝7（cm²）",
+      "id": "s4"
+     }
+    ]
+   },
+   "figure": "figs/r32/T⑥-1(5).png",
+   "figureRequired": true
+  },
+  {
+   "id": "R32T⑥-2",
+   "unitId": "r32.cards.adjacent_swaps",
+   "category": "oneline",
+   "domain": "場合の数",
+   "text": "1、2、3、……のように、整数が書かれているカードがあります。このカードの何枚かを1列に並べ、次のような操作をして、順番を入れかえることをします。操作：隣り合った2枚を選び、左右を入れかえます。例えば、123と並んでいる場合、1回の操作では、213や132とはできますが、312のようにはできません。(1) 12345の順に並んでいる状態から、54321の状態に並びかえるには、少なくとも何回の操作が必要ですか。(2) 1、2、3、…、18の順に並んでいる状態から、18、17、16、…、1の状態に並びかえるには、少なくとも何回の操作が必要ですか。(3) 1 1 2 1 2 3 1 2 3 4 1 2 3 4 5 の順に並んでいる状態から、5 4 4 3 3 3 2 2 2 2 1 1 1 1 1 の状態に並びかえるには、少なくとも何回の操作が必要ですか。",
+   "sourceText": "1、2、3、……のように、整数が書かれているカードがあります。このカードの何枚かを1列に並べ、次のような操作をして、順番を入れかえることをします。操作：隣り合った2枚を選び、左右を入れかえます。例えば、123と並んでいる場合、1回の操作では、213や132とはできますが、312のようにはできません。(1) 12345の順に並んでいる状態から、54321の状態に並びかえるには、少なくとも何回の操作が必要ですか。(2) 1、2、3、…、18の順に並んでいる状態から、18、17、16、…、1の状態に並びかえるには、少なくとも何回の操作が必要ですか。(3) 1 1 2 1 2 3 1 2 3 4 1 2 3 4 5 の順に並んでいる状態から、5 4 4 3 3 3 2 2 2 2 1 1 1 1 1 の状態に並びかえるには、少なくとも何回の操作が必要ですか。",
+   "source": {
+    "title": "R32T⑥-2",
+    "url": "https://app.notion.com/42c2b010743c8161ba59fe20ccdfeaaf",
+    "notionPageId": "42c2b010743c8161ba59fe20ccdfeaaf",
+    "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-32 立体図形(1)-円すい・角すい-.pdf",
+    "locator": "5年No.32 R32T⑥-2",
+    "scopeUnits": [
+     "R32"
+    ],
+    "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+    "verification": "2026-12-04 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答と一致。段階解説は教材の解説の解き方に即して作成し（H は解説がないので同じ型の N の解説に合わせた）、各ステップの式を Python（fractions）で検算。T⑥-2 は並べかえの最少回数を総当たりの組の数でも検算。",
+    "sourceAnswer": "(1) 10回 (2) 153回 (3) 70回",
+    "textOrigin": "notion-problem-body-verbatim",
+    "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。"
+   },
+   "answer": {
+    "parts": [
+     {
+      "n": "10",
+      "d": "1",
+      "unit": "回",
+      "dimension": "scalar",
+      "acceptedUnits": {
+       "回": "1"
+      },
+      "label": "(1)"
+     },
+     {
+      "n": "153",
+      "d": "1",
+      "unit": "回",
+      "dimension": "scalar",
+      "acceptedUnits": {
+       "回": "1"
+      },
+      "label": "(2)"
+     },
+     {
+      "n": "70",
+      "d": "1",
+      "unit": "回",
+      "dimension": "scalar",
+      "acceptedUnits": {
+       "回": "1"
+      },
+      "label": "(3)"
+     }
+    ]
+   },
+   "difficulty": 5,
+   "scopeUnits": [
+    "R32"
+   ],
+   "homeStudy": false,
+   "revision": 1,
+   "explanation": {
+    "steps": [
+     {
+      "title": "考え方",
+      "body": "大きいカードから順に、左はしへ1枚ずつ動かします。1回の操作で1つ左に進むので、動かす回数は「そのカードより左にある、自分より小さいカードの枚数」です。",
+      "equation": "回数＝左にある小さいカードの枚数の合計",
+      "id": "s1"
+     },
+     {
+      "title": "(1)",
+      "body": "5は4枚、4は3枚、3は2枚、2は1枚の小さいカードをこえます。",
+      "equation": "4＋3＋2＋1＝10（回）",
+      "checkpoint": {
+       "prompt": "(1)の答えは何回ですか。",
+       "answer": {
+        "n": "10",
+        "d": "1",
+        "unit": "回",
+        "dimension": "scalar",
+        "acceptedUnits": {
+         "回": "1"
+        }
+       }
+      },
+      "id": "s2"
+     },
+     {
+      "title": "(2)",
+      "body": "18は17枚、17は16枚、……、2は1枚をこえます。",
+      "equation": "17＋16＋…＋1＝(17＋1)×17÷2＝153（回）",
+      "id": "s3"
+     },
+     {
+      "title": "(3)",
+      "body": "同じ数は入れかえなくてよいので、自分より小さいカードだけを数えます。5は14枚、4（2枚）は9枚と12枚、3（3枚）は5・7・9枚、2（4枚）は2・3・4・5枚です。",
+      "equation": "14＋(9＋12)＋(5＋7＋9)＋(2＋3＋4＋5)＝70（回）",
+      "id": "s4"
+     }
+    ]
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "r32.pyramid.third_of_cube",
+   "name": "立方体を合同な四角すい3つに分ける：すい体は柱体の1/3",
+   "definition": "立方体を合同な四角すい3つに分ける：すい体は柱体の1/3",
+   "decision": "同じ底面・同じ高さの柱体を3つに分けた1つ分。すい体の体積＝底面積×高さ×1/3",
+   "domain": "立体図形",
+   "representativeId": "R32N①-1",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.pyramid.square_surface",
+   "name": "正四角すいの体積と表面積（側面は二等辺三角形4つ）",
+   "definition": "正四角すいの体積と表面積（側面は二等辺三角形4つ）",
+   "decision": "体積は底面積×高さ×1/3。表面積は底面＋合同な二等辺三角形4つ（三角形の高さは側面の高さを使う）",
+   "domain": "立体図形",
+   "representativeId": "R32H①-3",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.cone.volume_surface",
+   "name": "円すいの体積と表面積（側面積＝母線×半径×3.14）",
+   "definition": "円すいの体積と表面積（側面積＝母線×半径×3.14）",
+   "decision": "体積は半径×半径×3.14×高さ×1/3。側面積は母線×底面の半径×3.14 で、表面積は底面を足す",
+   "domain": "立体図形",
+   "representativeId": "R32H③-1",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.cone.on_cylinder",
+   "name": "円柱の上に円すいを重ねた立体の体積・表面積",
+   "definition": "円柱の上に円すいを重ねた立体の体積・表面積",
+   "decision": "体積は足す。表面は円すいの側面＋円柱の側面＋下の底面（重なった円は表面に出ない）",
+   "domain": "立体図形",
+   "representativeId": "R32H④-1",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.cone.half_cut",
+   "name": "円すいを半分に切った立体の体積・表面積",
+   "definition": "円すいを半分に切った立体の体積・表面積",
+   "decision": "体積・曲面・底面は円すいの半分。表面積には切り口の三角形（底辺＝直径、高さ＝円すいの高さ）を足す",
+   "domain": "立体図形",
+   "representativeId": "R32H④-2",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.frustum.square_surface",
+   "name": "四角すい台の表面積：切り口の1辺は相似比、側面は台形4つ",
+   "definition": "四角すい台の表面積：切り口の1辺は相似比、側面は台形4つ",
+   "decision": "切り取った小さい四角すいともとの四角すいは相似。側面の高さの比で切り口の1辺を出し、側面は台形で計算する",
+   "domain": "立体図形",
+   "representativeId": "R32H④-4",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.frustum.cone_stack",
+   "name": "展開図の円すい＋円すい台＝大きい円すい：半径・高さ・表面積・体積",
+   "definition": "展開図の円すい＋円すい台＝大きい円すい：半径・高さ・表面積・体積",
+   "decision": "小さい円すいと大きい円すいは相似。母線の比を高さの比に使い、表面積は大きい側面−小さい側面、体積は大−小",
+   "domain": "立体図形",
+   "representativeId": "R32H⑤-3",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.cone.rolling_mixed",
+   "name": "円すいを転がす（回転数が帯分数）：底面の半径・体積から高さ",
+   "definition": "円すいを転がす（回転数が帯分数）：底面の半径・体積から高さ",
+   "decision": "点線の円の半径＝母線。点線の円周＝底面の円周×回転数 なので、底面の半径＝母線÷回転数",
+   "domain": "立体図形",
+   "representativeId": "R32H⑥-3",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.roll.circle_around_two_circles",
+   "name": "2つの円のまわりを円が転がる：中心は半径の和の弧、正三角形で中心角",
+   "definition": "2つの円のまわりを円が転がる：中心は半径の和の弧、正三角形で中心角",
+   "decision": "動く円の中心は、固定した円の中心から半径の和だけはなれた弧の上。3つの円の中心を結んだ正三角形から弧の中心角を出す",
+   "domain": "図形の移動（転がり）",
+   "representativeId": "R32T⑤-2",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.roll.semicircle",
+   "name": "半円を転がす：曲線部分が通る図形・中心の線",
+   "definition": "半円を転がす：曲線部分が通る図形・中心の線",
+   "decision": "半円は「直径のはしを中心に回る」と「弧が直線の上を転がる」をくり返す。弧が転がる間、中心は弧の長さだけまっすぐ進む",
+   "domain": "図形の移動（転がり）",
+   "representativeId": "R32T⑤-3",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.train.tunnel_inside",
+   "name": "通過算：最後尾が入ってから先頭が出るまで＝トンネル−列車",
+   "definition": "通過算：最後尾が入ってから先頭が出るまで＝トンネル−列車",
+   "decision": "列車が「完全にかくれている」間に進む道のりはトンネル−列車。同じ速さなので時間は道のりに比例する",
+   "domain": "通過算",
+   "representativeId": "R32T⑥-1(3)",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.profit.discount_loss",
+   "name": "売買損益：見込んだ利益＋赤字＝値引き額",
+   "definition": "売買損益：見込んだ利益＋赤字＝値引き額",
+   "decision": "定価は原価＋見込んだ利益。値引きで利益がなくなり赤字になったので、値引き額＝見込んだ利益＋赤字",
+   "domain": "割合と比",
+   "representativeId": "R32T⑥-1(4)",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.similar.pyramid_sliver",
+   "name": "長方形を4つに分けた図の細長い四角形：ピラミッドの相似で辺を出す",
+   "definition": "長方形を4つに分けた図の細長い四角形：ピラミッドの相似で辺を出す",
+   "decision": "対角線と分け目の線でできるピラミッドの相似で横の長さを出し、その辺を底辺とする2つの三角形の高さの和で面積を出す",
+   "domain": "相似・辺の比・面積比",
+   "representativeId": "R32T⑥-1(5)",
+   "prerequisites": []
+  },
+  {
+   "id": "r32.cards.adjacent_swaps",
+   "name": "となりどうしを入れかえる回数：自分より左にある小さいカードの枚数の合計",
+   "definition": "となりどうしを入れかえる回数：自分より左にある小さいカードの枚数の合計",
+   "decision": "大きいカードから順に左はしへ動かす。1枚動かす回数は、その左にある自分より小さいカードの枚数（同じ数どうしは入れかえない）",
+   "domain": "場合の数",
+   "representativeId": "R32T⑥-2",
+   "prerequisites": []
+  }
+ ],
+ "links": [
+  {
+   "from": "r32.pyramid.third_of_cube",
+   "to": "r32.pyramid.square_surface",
+   "relation": "extension",
+   "difference": "体積の1/3の意味から、正四角すいの体積と表面積へ。"
+  },
+  {
+   "from": "r32.cone.volume_surface",
+   "to": "r32.cone.on_cylinder",
+   "relation": "extension",
+   "difference": "円すい1つから、円柱と重ねた立体（見えなくなる面）へ。"
+  },
+  {
+   "from": "r32.cone.volume_surface",
+   "to": "r32.cone.half_cut",
+   "relation": "extension",
+   "difference": "円すい1つから、半分に切って切り口が加わる立体へ。"
+  },
+  {
+   "from": "r32.frustum.square_surface",
+   "to": "r32.frustum.cone_stack",
+   "relation": "extension",
+   "difference": "四角すい台の相似から、展開図の円すいと円すい台を組み合わせる形へ。"
+  },
+  {
+   "from": "r32.cone.volume_surface",
+   "to": "r32.cone.rolling_mixed",
+   "relation": "extension",
+   "difference": "円すいの体積から、転がした回転数で半径を出して高さを逆算する形へ。"
+  }
+ ],
+ "analysis": [
+  {
+   "kind": "selection_basis",
+   "detail": "Notion問題DBのR32で「代表」にした14問（細分類×難易度ごと）。H（家庭学習用）はNの数値替えなのでHを代表にし、同じマスに代表のないN①-1と、T（R31の復習）の応用問題・総合問題を加えた。計算マスターは同じ細分類×難易度にすでに代表があるので代表にしない。"
+  },
+  {
+   "kind": "difficulty",
+   "detail": "DはNotionの難易度（細分類の基礎難度＋上乗せ）。"
+  },
+  {
+   "kind": "scope",
+   "detail": "R32は12/4に履修。直近授業をR32にする。次回グノレブ（12/11、No.28〜31）の範囲はR28〜R31のまま（R32は入れない）。"
+  }
+ ]
+}

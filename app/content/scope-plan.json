@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-27",
+  "asOf": "2026-12-04",
   "sourceOfTruth": "Notion",
   "recentLesson": {
-    "unit": "R31"
+    "unit": "R32"
   },
   "nextAssessment": {
     "activeLearnedUnits": [
