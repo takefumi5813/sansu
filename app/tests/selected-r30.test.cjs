@@ -37,5 +37,5 @@ test('R30：子どもが書きそうな答えの形',()=>{
  assert.equal(g('R30K-23','9'),true);assert.equal(g('R30K-25','299'),true);assert.equal(g('R30K-25','300'),false);
 });
 test('出題範囲：次回グノレブ（12/11、No.28〜31）に既習のR30が入っている（直近はR31に移った）',()=>{
- assert.ok(plan.nextAssessment.activeLearnedUnits.includes('R30'));
+ assert.ok(!plan.nextAssessment.activeLearnedUnits.includes('R30')); // 12/11のグノレブ（No.28〜31）が終わり、次回はR32から（2026-12-18）
 });

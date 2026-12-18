@@ -56908,6 +56908,546 @@
       "role": "代表"
     },
     {
+      "id": "R33H④-3",
+      "unitId": "r33.rotation.frustum_trapezoid",
+      "category": "geometry",
+      "domain": "立体図形",
+      "text": "※円周率は3.14とします。台形を、直線ℓを軸として1回転させてできる立体の体積と表面積を求めなさい。（図：上の辺3cm・下の辺6cm・軸上4cm・ななめの辺5cm）",
+      "sourceText": "※円周率は3.14とします。台形を、直線ℓを軸として1回転させてできる立体の体積と表面積を求めなさい。（図：上の辺3cm・下の辺6cm・軸上4cm・ななめの辺5cm）",
+      "source": {
+        "title": "R33H④-3",
+        "url": "https://app.notion.com/43a2b010743c819a9844eac1b5987c29",
+        "notionPageId": "43a2b010743c819a9844eac1b5987c29",
+        "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-33 立体図形(2)-投影図・回転体-.pdf",
+        "locator": "5年No.33 R33H④-3（図は後期3 図版p.883（問題の図）と同じ切り抜き）",
+        "scopeUnits": [
+          "R33"
+        ],
+        "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+        "verification": "2026-12-18 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答（解答一覧 原本p.46）と一致。段階解説は同じ型の N の解説の解き方に合わせて作成し、各ステップの式を Python（fractions）で検算。",
+        "sourceAnswer": "体積263.76cm³・表面積282.6cm²",
+        "textOrigin": "notion-problem-body-verbatim",
+        "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+        "figureSha256": "7089657c1f5cf99ec1481d596f410b49055f831596e417e19f277efc34ed19a5"
+      },
+      "answer": {
+        "parts": [
+          {
+            "n": "6594",
+            "d": "25",
+            "unit": "cm³",
+            "dimension": "volume",
+            "acceptedUnits": {
+              "cm³": "1",
+              "cm3": "1",
+              "立方センチメートル": "1"
+            },
+            "label": "体積"
+          },
+          {
+            "n": "1413",
+            "d": "5",
+            "unit": "cm²",
+            "dimension": "area",
+            "acceptedUnits": {
+              "cm²": "1",
+              "cm2": "1",
+              "平方センチメートル": "1"
+            },
+            "label": "表面積"
+          }
+        ]
+      },
+      "difficulty": 5,
+      "scopeUnits": [
+        "R33"
+      ],
+      "homeStudy": true,
+      "revision": 1,
+      "explanation": {
+        "steps": [
+          {
+            "title": "できる立体",
+            "body": "台形を回転させると、円すい台（大きい円すいから小さい円すいを切り取った形）になります。上の円の半径3cm、下の円の半径6cmです。",
+            "equation": "円すい台＝大きい円すい－小さい円すい",
+            "id": "s1"
+          },
+          {
+            "title": "切り取った円すいを補う",
+            "body": "ななめの辺をのばして軸と交わる点を考えると、上の三角形と全体の三角形は相似で、相似比は 3：6＝1：2 です。台形の高さ4cm・ななめの辺5cmが、全体と小さい三角形の差1つ分にあたります。",
+            "equation": "小さい円すい：高さ4cm・母線5cm／大きい円すい：高さ8cm・母線10cm",
+            "id": "s2"
+          },
+          {
+            "title": "体積",
+            "body": "大きい円すいから小さい円すいを引きます。×3.14は最後にまとめます。",
+            "equation": "(6×6×8－3×3×4)×1/3×3.14＝84×3.14＝263.76（cm³）",
+            "checkpoint": {
+              "prompt": "体積は何cm³ですか。",
+              "answer": {
+                "n": "6594",
+                "d": "25",
+                "unit": "cm³",
+                "dimension": "volume",
+                "acceptedUnits": {
+                  "cm³": "1",
+                  "cm3": "1",
+                  "立方センチメートル": "1"
+                }
+              }
+            },
+            "id": "s3"
+          },
+          {
+            "title": "表面積の分け方",
+            "body": "表面は「上の円」「下の円」「側面」の3つです。側面は大きい円すいの側面から小さい円すいの側面を引きます（側面積＝母線×半径×3.14）。",
+            "equation": "上の円＋下の円＋(大きい側面－小さい側面)",
+            "id": "s4"
+          },
+          {
+            "title": "表面積",
+            "body": "まとめて×3.14 します。",
+            "equation": "(3×3＋6×6＋10×6－5×3)×3.14＝90×3.14＝282.6（cm²）",
+            "id": "s5"
+          }
+        ]
+      },
+      "figure": "figs/r33/H④-3.png",
+      "figureRequired": true,
+      "notionId": "43a2b010743c819a9844eac1b5987c29",
+      "subdivision": {
+        "id": "3fd2b010743c8197a9b5d08d40233dd5",
+        "name": "平面図形の回転による立体の構成",
+        "chu": "回転体",
+        "dai": "立体図形",
+        "order": 518
+      },
+      "role": "代表"
+    },
+    {
+      "id": "R33H⑥-2",
+      "unitId": "r33.rotation.parallelogram_across_axis",
+      "category": "geometry",
+      "domain": "立体図形",
+      "text": "※円周率は3.14とします。図のような平行四辺形を、直線ℓを軸として1回転させてできる立体の体積を求めなさい。（図：軸上6cm、下の辺は軸から左へ8cm、上の辺は軸から右へ8cm）",
+      "sourceText": "※円周率は3.14とします。図のような平行四辺形を、直線ℓを軸として1回転させてできる立体の体積を求めなさい。（図：軸上6cm、下の辺は軸から左へ8cm、上の辺は軸から右へ8cm）",
+      "source": {
+        "title": "R33H⑥-2",
+        "url": "https://app.notion.com/43a2b010743c810580f7c599ad64f76a",
+        "notionPageId": "43a2b010743c810580f7c599ad64f76a",
+        "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-33 立体図形(2)-投影図・回転体-.pdf",
+        "locator": "5年No.33 R33H⑥-2（図は後期3 図版p.890（問題の図）と同じ切り抜き）",
+        "scopeUnits": [
+          "R33"
+        ],
+        "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+        "verification": "2026-12-18 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答（解答一覧 原本p.46）と一致。段階解説は同じ型の N の解説の解き方に合わせて作成し、各ステップの式を Python（fractions）で検算。",
+        "sourceAnswer": "703.36cm³",
+        "textOrigin": "notion-problem-body-verbatim",
+        "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+        "figureSha256": "9338fcaebe59ec291a3440e0648ef93740666fceeee455854765aea0dff56f76"
+      },
+      "answer": {
+        "n": "17584",
+        "d": "25",
+        "unit": "cm³",
+        "dimension": "volume",
+        "acceptedUnits": {
+          "cm³": "1",
+          "cm3": "1",
+          "立方センチメートル": "1"
+        }
+      },
+      "difficulty": 6,
+      "scopeUnits": [
+        "R33"
+      ],
+      "homeStudy": true,
+      "revision": 1,
+      "explanation": {
+        "steps": [
+          {
+            "title": "軸をまたぐ図形は折り返す",
+            "body": "平行四辺形は軸の左右にまたがっています。回転させると左右は同じ円をえがくので、右側を左に折り返して重ね、外側の線だけを回転させます。",
+            "equation": "折り返して外側の形を回転",
+            "id": "s1"
+          },
+          {
+            "title": "交わる点の位置",
+            "body": "折り返すと、2本のななめの線が交わります。上下の辺の長さが同じ8cmなので、交わる点は真ん中の高さ（6cmの半分の3cm）で、軸から8cmの半分の4cmの所です。",
+            "equation": "交点：高さ3cm、軸から4cm",
+            "checkpoint": {
+              "prompt": "交わる点は軸から何cmの所ですか。",
+              "answer": {
+                "n": "4",
+                "d": "1",
+                "unit": "cm",
+                "dimension": "length",
+                "acceptedUnits": {
+                  "cm": "1",
+                  "センチメートル": "1",
+                  "mm": "1/10",
+                  "m": "100"
+                }
+              }
+            },
+            "id": "s2"
+          },
+          {
+            "title": "できる立体",
+            "body": "下半分は、高さ6cmの円すい（半径8cm）から、高さ3cmの円すい（半径4cm）を取った円すい台です。上半分も同じ形が逆向きについています。",
+            "equation": "円すい台2つ",
+            "id": "s3"
+          },
+          {
+            "title": "体積",
+            "body": "円すい台1つ分を2倍します。",
+            "equation": "(8×8×6×1/3－4×4×3×1/3)×2×3.14＝224×3.14＝703.36（cm³）",
+            "id": "s4"
+          }
+        ]
+      },
+      "figure": "figs/r33/H⑥-2.png",
+      "figureRequired": true,
+      "notionId": "43a2b010743c810580f7c599ad64f76a",
+      "subdivision": {
+        "id": "3fd2b010743c8197a9b5d08d40233dd5",
+        "name": "平面図形の回転による立体の構成",
+        "chu": "回転体",
+        "dai": "立体図形",
+        "order": 518
+      },
+      "role": "代表"
+    },
+    {
+      "id": "R33H⑥-4",
+      "unitId": "r33.rotation.two_rectangles_height",
+      "category": "geometry",
+      "domain": "立体図形",
+      "text": "※円周率は3.14とします。2辺の長さが8cmと15cmの長方形の紙2枚を図のように組み合わせました。この図形を、直線ℓを軸として1回転させてできる立体の体積が7661.6cm³のとき、xの長さを求めなさい。（図：軸の左 横8cm・たて15cm、軸の右 横15cm・たて8cm、重なりの高さx）",
+      "sourceText": "※円周率は3.14とします。2辺の長さが8cmと15cmの長方形の紙2枚を図のように組み合わせました。この図形を、直線ℓを軸として1回転させてできる立体の体積が7661.6cm³のとき、xの長さを求めなさい。（図：軸の左 横8cm・たて15cm、軸の右 横15cm・たて8cm、重なりの高さx）",
+      "source": {
+        "title": "R33H⑥-4",
+        "url": "https://app.notion.com/43a2b010743c81718b9cc566e1b83100",
+        "notionPageId": "43a2b010743c81718b9cc566e1b83100",
+        "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-33 立体図形(2)-投影図・回転体-.pdf",
+        "locator": "5年No.33 R33H⑥-4（図は後期3 図版p.892（問題の図）と同じ切り抜き）",
+        "scopeUnits": [
+          "R33"
+        ],
+        "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+        "verification": "2026-12-18 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答（解答一覧 原本p.46）と一致。段階解説は同じ型の N の解説の解き方に合わせて作成し、各ステップの式を Python（fractions）で検算。",
+        "sourceAnswer": "5cm",
+        "textOrigin": "notion-problem-body-verbatim",
+        "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+        "figureSha256": "380dd705b34376e24fc2a2095334257a327aad4614f1c2c21f331bd2566e100b"
+      },
+      "answer": {
+        "n": "5",
+        "d": "1",
+        "unit": "cm",
+        "dimension": "length",
+        "acceptedUnits": {
+          "cm": "1",
+          "センチメートル": "1",
+          "mm": "1/10",
+          "m": "100"
+        }
+      },
+      "difficulty": 5,
+      "scopeUnits": [
+        "R33"
+      ],
+      "homeStudy": true,
+      "revision": 1,
+      "explanation": {
+        "steps": [
+          {
+            "title": "折り返して円柱2つ",
+            "body": "軸の左右で形がちがうので、片側に折り返して重ねたときの外側の形を回転させます。下は横15cm・たて8cmの長方形（右の紙）、その上に左の紙（横8cm）の残りがのります。",
+            "equation": "下：半径15cm・高さ8cmの円柱／上：半径8cmの円柱",
+            "id": "s1"
+          },
+          {
+            "title": "体積を×3.14の前の数で",
+            "body": "7661.6÷3.14＝2440。下の円柱は 15×15×8＝1800 です。",
+            "equation": "2440－1800＝640",
+            "id": "s2"
+          },
+          {
+            "title": "上の円柱の高さ",
+            "body": "上の円柱の底面は 8×8＝64 なので、高さは 640÷64 です。",
+            "equation": "640÷64＝10（cm）",
+            "checkpoint": {
+              "prompt": "上の円柱の高さは何cmですか。",
+              "answer": {
+                "n": "10",
+                "d": "1",
+                "unit": "cm",
+                "dimension": "length",
+                "acceptedUnits": {
+                  "cm": "1",
+                  "センチメートル": "1",
+                  "mm": "1/10",
+                  "m": "100"
+                }
+              }
+            },
+            "id": "s3"
+          },
+          {
+            "title": "xを求める",
+            "body": "左の紙のたて15cmのうち、上に出ている部分が10cmなので、残りが重なっている部分 x です。",
+            "equation": "x＝15－10＝5（cm）",
+            "id": "s4"
+          }
+        ]
+      },
+      "figure": "figs/r33/H⑥-4.png",
+      "figureRequired": true,
+      "notionId": "43a2b010743c81718b9cc566e1b83100",
+      "subdivision": {
+        "id": "3fd2b010743c8197a9b5d08d40233dd5",
+        "name": "平面図形の回転による立体の構成",
+        "chu": "回転体",
+        "dai": "立体図形",
+        "order": 518
+      },
+      "role": "代表"
+    },
+    {
+      "id": "R33H⑦-3",
+      "unitId": "r33.projection.roof_solid",
+      "category": "geometry",
+      "domain": "立体図形",
+      "text": "5つの面で囲まれた立体を真上と真正面から見た図です。この立体の体積を求めなさい。（図：真上 横20cm・たて10cmの長方形で、左右の辺から内側に5cm入った所で稜線が交わる形、真正面 高さ6cmの台形（左右4cmずつ内側））",
+      "sourceText": "5つの面で囲まれた立体を真上と真正面から見た図です。この立体の体積を求めなさい。（図：真上 横20cm・たて10cmの長方形で、左右の辺から内側に5cm入った所で稜線が交わる形、真正面 高さ6cmの台形（左右4cmずつ内側））",
+      "source": {
+        "title": "R33H⑦-3",
+        "url": "https://app.notion.com/43a2b010743c812db212ed7f912a163c",
+        "notionPageId": "43a2b010743c812db212ed7f912a163c",
+        "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-33 立体図形(2)-投影図・回転体-.pdf",
+        "locator": "5年No.33 R33H⑦-3（図は後期3 図版p.895（問題の図）と同じ切り抜き）",
+        "scopeUnits": [
+          "R33"
+        ],
+        "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+        "verification": "2026-12-18 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答（解答一覧 原本p.46）と一致。段階解説は同じ型の N の解説の解き方に合わせて作成し、各ステップの式を Python（fractions）で検算。",
+        "sourceAnswer": "520cm³",
+        "textOrigin": "notion-problem-body-verbatim",
+        "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+        "figureSha256": "a19c3a4e9ce0b802d0f57ce4decbc64291c1e7ee46599126bc8ddf7ded0f8f86"
+      },
+      "answer": {
+        "n": "520",
+        "d": "1",
+        "unit": "cm³",
+        "dimension": "volume",
+        "acceptedUnits": {
+          "cm³": "1",
+          "cm3": "1",
+          "立方センチメートル": "1"
+        }
+      },
+      "difficulty": 5,
+      "scopeUnits": [
+        "R33"
+      ],
+      "homeStudy": true,
+      "revision": 1,
+      "explanation": {
+        "steps": [
+          {
+            "title": "立体の形",
+            "body": "真上から見ると横20cm・たて10cmの長方形で、左右の辺から5cm内側（たての半分）に稜線が集まっています。真正面から見ると高さ6cmの台形で、左右の4cmがななめです。屋根のような形です。",
+            "equation": "左右の端：四角すい／まん中：三角柱",
+            "id": "s1"
+          },
+          {
+            "title": "両端の四角すい",
+            "body": "両端を切り取ると、底面がたて10cm・横4cmの長方形で高さ6cmの四角すいが2つできます。",
+            "equation": "10×4×6×1/3×2＝160（cm³）",
+            "id": "s2"
+          },
+          {
+            "title": "まん中の三角柱",
+            "body": "まん中は、底辺10cm・高さ6cmの三角形を底面にして、長さ 20－4×2＝12cm の三角柱です。",
+            "equation": "10×6÷2×12＝360（cm³）",
+            "checkpoint": {
+              "prompt": "まん中の三角柱の長さは何cmですか。",
+              "answer": {
+                "n": "12",
+                "d": "1",
+                "unit": "cm",
+                "dimension": "length",
+                "acceptedUnits": {
+                  "cm": "1",
+                  "センチメートル": "1",
+                  "mm": "1/10",
+                  "m": "100"
+                }
+              }
+            },
+            "id": "s3"
+          },
+          {
+            "title": "体積",
+            "body": "2つを合わせます。",
+            "equation": "160＋360＝520（cm³）",
+            "id": "s4"
+          }
+        ]
+      },
+      "figure": "figs/r33/H⑦-3.png",
+      "figureRequired": true,
+      "notionId": "43a2b010743c812db212ed7f912a163c",
+      "subdivision": {
+        "id": "3fd2b010743c81c6bd8fff8a6c7f06e9",
+        "name": "投影の対応を使って立体と寸法を復元する",
+        "chu": "積み木・見取り図・色ぬり",
+        "dai": "立体図形",
+        "order": 474
+      },
+      "role": "代表"
+    },
+    {
+      "id": "R33H⑦-4",
+      "unitId": "r33.projection.cube_minus_quarter_cylinder",
+      "category": "geometry",
+      "domain": "立体図形",
+      "text": "※円周率は3.14とします。1辺の長さが8cmの立方体の一部分を切り取った立体を、真正面と真上から見た図です。真正面から見た図の中の小さい正方形の1辺の長さは4cmです。真上から見た図の曲線の部分は、1つの頂点を中心とした半径4cmの円の一部分です。(1) この立体の頂点の数を求めなさい。(2) この立体の面の数を求めなさい。(3) この立体の体積を求めなさい。(4) この立体の表面積を求めなさい。",
+      "sourceText": "※円周率は3.14とします。1辺の長さが8cmの立方体の一部分を切り取った立体を、真正面と真上から見た図です。真正面から見た図の中の小さい正方形の1辺の長さは4cmです。真上から見た図の曲線の部分は、1つの頂点を中心とした半径4cmの円の一部分です。(1) この立体の頂点の数を求めなさい。(2) この立体の面の数を求めなさい。(3) この立体の体積を求めなさい。(4) この立体の表面積を求めなさい。",
+      "source": {
+        "title": "R33H⑦-4",
+        "url": "https://app.notion.com/43a2b010743c816bac43ff3ddfb1c2c0",
+        "notionPageId": "43a2b010743c816bac43ff3ddfb1c2c0",
+        "path": "C:/Users/tsuzu/Dropbox/算数DB/原本/5年授業/5-33 立体図形(2)-投影図・回転体-.pdf",
+        "locator": "5年No.33 R33H⑦-4（図は後期3 図版p.896（問題の図）と同じ切り抜き）",
+        "scopeUnits": [
+          "R33"
+        ],
+        "databasePath": "C:/Users/tsuzu/Dropbox/算数DB/本文/算数DB_通常授業_後期.md",
+        "verification": "2026-12-18 Claude作成。問題文・答えは Notion 問題DB（原本から全文）と一致し、答えは公式解答（解答一覧 原本p.46）と一致。段階解説は同じ型の N の解説の解き方に合わせて作成し、各ステップの式を Python（fractions）で検算。",
+        "sourceAnswer": "(1) 12個 (2) 8個 (3) 461.76cm³ (4) 377.12cm²",
+        "textOrigin": "notion-problem-body-verbatim",
+        "difficultyProvenance": "Notion細分類の基礎難度＋上乗せ。",
+        "figureSha256": "193a5a0210bcc619d18be1f11c33b02eab5369396afb39f93db662b21d50b03c"
+      },
+      "answer": {
+        "parts": [
+          {
+            "n": "12",
+            "d": "1",
+            "unit": "個",
+            "dimension": "scalar",
+            "acceptedUnits": {
+              "個": "1"
+            },
+            "label": "(1)"
+          },
+          {
+            "n": "8",
+            "d": "1",
+            "unit": "個",
+            "dimension": "scalar",
+            "acceptedUnits": {
+              "個": "1"
+            },
+            "label": "(2)"
+          },
+          {
+            "n": "11544",
+            "d": "25",
+            "unit": "cm³",
+            "dimension": "volume",
+            "acceptedUnits": {
+              "cm³": "1",
+              "cm3": "1",
+              "立方センチメートル": "1"
+            },
+            "label": "(3)"
+          },
+          {
+            "n": "9428",
+            "d": "25",
+            "unit": "cm²",
+            "dimension": "area",
+            "acceptedUnits": {
+              "cm²": "1",
+              "cm2": "1",
+              "平方センチメートル": "1"
+            },
+            "label": "(4)"
+          }
+        ]
+      },
+      "difficulty": 6,
+      "scopeUnits": [
+        "R33"
+      ],
+      "homeStudy": true,
+      "revision": 1,
+      "explanation": {
+        "steps": [
+          {
+            "title": "立体の形",
+            "body": "1辺8cmの立方体の上の1つの角から、半径4cm・高さ4cmの四分円柱（円柱を4等分した1つ）を切り取った形です。",
+            "equation": "立方体－四分円柱",
+            "id": "s1"
+          },
+          {
+            "title": "(1)(2) 頂点と面",
+            "body": "立方体の頂点8個のうち1個がなくなり、切り口のまわりに頂点が5個増えます。面は立方体の6面に、切り口の曲面と四分円の底の面の2つが増えます。",
+            "equation": "頂点 8－1＋5＝12（個）、面 6＋2＝8（個）",
+            "id": "s2"
+          },
+          {
+            "title": "(3) 体積",
+            "body": "立方体から四分円柱を引きます。",
+            "equation": "8×8×8－4×4×3.14÷4×4＝512－50.24＝461.76（cm³）",
+            "checkpoint": {
+              "prompt": "(3)の答えは何cm³ですか。",
+              "answer": {
+                "n": "11544",
+                "d": "25",
+                "unit": "cm³",
+                "dimension": "volume",
+                "acceptedUnits": {
+                  "cm³": "1",
+                  "cm3": "1",
+                  "立方センチメートル": "1"
+                }
+              }
+            },
+            "id": "s3"
+          },
+          {
+            "title": "(4) 表面積の工夫",
+            "body": "上の面で欠けた四分円は、切り口の底（4cm下の四分円）と同じ大きさなので、上から見える面積は変わりません。欠けたのは横の2つの面の 4×4 の正方形2つ分で、そのかわりに曲面が増えます。",
+            "equation": "立方体の表面積－4×4×2＋曲面",
+            "id": "s4"
+          },
+          {
+            "title": "(4) 表面積",
+            "body": "曲面は、弧の長さ（8×3.14÷4）×高さ4cm です。",
+            "equation": "8×8×6－32＋8×3.14÷4×4＝384－32＋25.12＝377.12（cm²）",
+            "id": "s5"
+          }
+        ]
+      },
+      "figure": "figs/r33/H⑦-4.png",
+      "figureRequired": true,
+      "notionId": "43a2b010743c816bac43ff3ddfb1c2c0",
+      "subdivision": {
+        "id": "3fd2b010743c81c6bd8fff8a6c7f06e9",
+        "name": "投影の対応を使って立体と寸法を復元する",
+        "chu": "積み木・見取り図・色ぬり",
+        "dai": "立体図形",
+        "order": 474
+      },
+      "role": "代表"
+    },
+    {
       "id": "R24H①-2",
       "unitId": "work.parallel.complete",
       "category": "oneline",
@@ -228127,6 +228667,51 @@
       "prerequisites": []
     },
     {
+      "id": "r33.rotation.frustum_trapezoid",
+      "name": "台形を回転→円すい台：切り取った円すいを相似で補う",
+      "definition": "台形を回転→円すい台：切り取った円すいを相似で補う",
+      "decision": "台形のななめの辺をのばして大きい円すいを作る。上底：下底が相似比。体積は大−小、側面積は大きい側面−小さい側面",
+      "domain": "立体図形",
+      "representativeId": "R33H④-3",
+      "prerequisites": []
+    },
+    {
+      "id": "r33.rotation.parallelogram_across_axis",
+      "name": "軸をまたぐ平行四辺形を回転：折り返すと円すい台2つ",
+      "definition": "軸をまたぐ平行四辺形を回転：折り返すと円すい台2つ",
+      "decision": "軸の左右にまたがる図形は片側に折り返して外側の線だけを回転。交わる点の位置を相似で出す",
+      "domain": "立体図形",
+      "representativeId": "R33H⑥-2",
+      "prerequisites": []
+    },
+    {
+      "id": "r33.rotation.two_rectangles_height",
+      "name": "長方形2枚を回転→円柱2つ：体積から重なりの長さを逆算",
+      "definition": "長方形2枚を回転→円柱2つ：体積から重なりの長さを逆算",
+      "decision": "軸の左右で形がちがうときは折り返して外側の形を回転。×3.14の前の数で体積を比べて高さを出す",
+      "domain": "立体図形",
+      "representativeId": "R33H⑥-4",
+      "prerequisites": []
+    },
+    {
+      "id": "r33.projection.roof_solid",
+      "name": "5つの面で囲まれた屋根形の立体：両端の四角すい＋まん中の三角柱",
+      "definition": "5つの面で囲まれた屋根形の立体：両端の四角すい＋まん中の三角柱",
+      "decision": "真上・真正面から見た図で、両端を四角すい2つ、まん中を三角柱に分けて体積を足す",
+      "domain": "立体図形",
+      "representativeId": "R33H⑦-3",
+      "prerequisites": []
+    },
+    {
+      "id": "r33.projection.cube_minus_quarter_cylinder",
+      "name": "立方体から四分円柱を切り取った立体：頂点・面の数と体積・表面積",
+      "definition": "立方体から四分円柱を切り取った立体：頂点・面の数と体積・表面積",
+      "decision": "体積は立方体−四分円柱。表面積は、上の欠けた四分円と切り口の底が同じ大きさになることを使い、横の正方形2つを引いて曲面を足す",
+      "domain": "立体図形",
+      "representativeId": "R33H⑦-4",
+      "prerequisites": []
+    },
+    {
       "id": "work.parallel.complete",
       "name": "2人の仕事量を合わせる",
       "domain": "仕事算",
@@ -245928,6 +246513,18 @@
       "to": "r32.cone.rolling_mixed",
       "relation": "extension",
       "difference": "円すいの体積から、転がした回転数で半径を出して高さを逆算する形へ。"
+    },
+    {
+      "from": "r33.rotation.frustum_trapezoid",
+      "to": "r33.rotation.parallelogram_across_axis",
+      "relation": "extension",
+      "difference": "台形の円すい台から、軸をまたいで円すい台が2つできる形へ。"
+    },
+    {
+      "from": "r33.projection.roof_solid",
+      "to": "r33.projection.cube_minus_quarter_cylinder",
+      "relation": "extension",
+      "difference": "投影図からの体積（分けて足す）から、切り取った立体の表面積の工夫へ。"
     },
     {
       "from": "work.parallel.complete",

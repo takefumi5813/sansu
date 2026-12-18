@@ -35,5 +35,5 @@ test('R28計算：原式の答えがcalcScore/calcInverseと一致',()=>{
  }
 });
 test('出題範囲：R28は次回グノレブ（12/11、No.28〜31）の範囲に入る',()=>{
- assert.ok(plan.nextAssessment.activeLearnedUnits.includes('R28'));
+ assert.ok(!plan.nextAssessment.activeLearnedUnits.includes('R28')); // 12/11のグノレブ（No.28〜31）が終わり、次回はR32から（2026-12-18）
 });

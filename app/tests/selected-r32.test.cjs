@@ -37,6 +37,6 @@ test('R32：子どもが書きそうな答えの形',()=>{
  assert.equal(g('R32T⑥-1(5)','7'),true);
  assert.equal(g('R32T⑥-2',['10','153','70']),true);assert.equal(g('R32T⑥-2',['9','153','105']),false);
 });
-test('出題範囲：直近R32、次回グノレブ（12/11、No.28〜31）はR28〜R31のまま（R32は入れない）',()=>{
- assert.equal(plan.recentLesson.unit,'R32');assert.deepEqual(plan.nextAssessment.activeLearnedUnits,['R28','R29','R30','R31']);
+test('出題範囲：R32は次回グノレブ（12/11の次）の範囲に入る（2026-12-18 更新）',()=>{
+ assert.notEqual(plan.recentLesson.unit,'R32');assert.ok(plan.nextAssessment.activeLearnedUnits.includes('R32'));
 });

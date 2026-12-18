@@ -21495,6 +21495,41 @@
    "difficulty": 5,
    "rep": true,
    "variant": false
+  },
+  "43a2b010743c819a9844eac1b5987c29": {
+   "sub": "3fd2b010743c8197a9b5d08d40233dd5",
+   "related": [],
+   "difficulty": 5,
+   "rep": true,
+   "variant": false
+  },
+  "43a2b010743c810580f7c599ad64f76a": {
+   "sub": "3fd2b010743c8197a9b5d08d40233dd5",
+   "related": [],
+   "difficulty": 6,
+   "rep": true,
+   "variant": false
+  },
+  "43a2b010743c81718b9cc566e1b83100": {
+   "sub": "3fd2b010743c8197a9b5d08d40233dd5",
+   "related": [],
+   "difficulty": 5,
+   "rep": true,
+   "variant": false
+  },
+  "43a2b010743c812db212ed7f912a163c": {
+   "sub": "3fd2b010743c81c6bd8fff8a6c7f06e9",
+   "related": [],
+   "difficulty": 5,
+   "rep": true,
+   "variant": false
+  },
+  "43a2b010743c816bac43ff3ddfb1c2c0": {
+   "sub": "3fd2b010743c81c6bd8fff8a6c7f06e9",
+   "related": [],
+   "difficulty": 6,
+   "rep": true,
+   "variant": false
   }
  }
 }
